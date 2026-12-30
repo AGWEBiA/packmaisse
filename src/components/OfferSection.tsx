@@ -1,6 +1,7 @@
 import { Check, Shield, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import ScrollReveal from "./ScrollReveal";
+import { withTrackingParams } from "@/lib/checkout";
 
 const items = [
   "Acesso Vitalício ao Pack Contador Estratégico IA",
@@ -63,7 +64,7 @@ const OfferSection = () => {
                   <p className="text-primary-foreground/70 text-xs sm:text-sm mb-2">Mas hoje, você tem acesso por apenas:</p>
                   <p className="text-primary-foreground text-4xl sm:text-6xl font-[Poppins] font-extrabold mb-1 tracking-tight">R$ 297</p>
                   <p className="text-primary-foreground/60 text-xs sm:text-sm mb-6 sm:mb-10">ou 12x de R$ 30,72</p>
-                  <a href="https://pay.kiwify.com.br/8HMYice" target="_blank" rel="noopener noreferrer" className="w-full">
+                  <a href={withTrackingParams("https://pay.kiwify.com.br/8HMYice")} target="_blank" rel="noopener noreferrer" className="w-full">
                     <Button
                       size="lg"
                       className="bg-primary-foreground text-primary hover:bg-primary-foreground/90 w-full py-5 sm:py-7 text-sm sm:text-base font-bold shadow-xl rounded-xl"
